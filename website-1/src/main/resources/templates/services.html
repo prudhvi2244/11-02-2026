@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Services</title>
+</head>
+<body>
+    <h2 style="text-align:center">Services</h2>
+    <hr/>
+<ul th:each="service:${services}">
+    <li th:text="${service}"></li>
+</ul>
+</body>
+</html>
